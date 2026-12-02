@@ -1,0 +1,10 @@
+NoBlo - recréation en SwiftUI
+
+1. Ouvre NoBlo.xcodeproj dans Xcode (15 ou plus).
+2. Target NoBlo > Signing & Capabilities : choisis ton Team. Si tu republies l'app existante,
+   remplace le Bundle Identifier (fr.jcanger.NoBlo est un exemple) par l'identifiant d'origine.
+3. Lance sur un simulateur ou un appareil (iOS 16 minimum, iPhone et iPad).
+
+Les règles se règlent en haut de NoBlo/GameModel.swift (points par capture, bonus de ligne,
+probabilités de la nouvelle ligne).
+Icône de l'app : non incluse (à ajouter dans Assets.xcassets > AppIcon).
